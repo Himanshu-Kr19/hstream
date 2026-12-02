@@ -1,0 +1,202 @@
+[
+  {
+    "id": "dd-india",
+    "name": "DD India",
+    "category": "News",
+    "language": "English",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/8/master.m3u8",
+    "logoText": "DDI",
+    "accentColor": "#2563EB"
+  },
+  {
+    "id": "dd-news",
+    "name": "DD News",
+    "category": "News",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube-nocookie.com/embed/live_stream?channel=UCKwucPzHZ7zCUIf7If-Wo1g",
+    "logoText": "DDN",
+    "accentColor": "#DC2626"
+  },
+  {
+    "id": "cnn-news18",
+    "name": "CNN-News18",
+    "category": "News",
+    "language": "English",
+    "type": "hls",
+    "sourceUrl": "https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8",
+    "logoText": "N18",
+    "accentColor": "#E11D48"
+  },
+  {
+    "id": "wion",
+    "name": "WION",
+    "category": "News",
+    "language": "English",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube-nocookie.com/embed/live_stream?channel=UC_gUM8rL-Lrg6O3adPW9K1g",
+    "logoText": "WION",
+    "accentColor": "#0284C7"
+  },
+  {
+    "id": "aastha-tv",
+    "name": "Aastha TV",
+    "category": "Devotional & Spiritual",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8",
+    "logoText": "AAS",
+    "accentColor": "#EA580C"
+  },
+  {
+    "id": "sanskar-tv",
+    "name": "Sanskar TV",
+    "category": "Devotional & Spiritual",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube-nocookie.com/embed/live_stream?channel=UCT_QwW7Tbew5qrYNb2auqAQ",
+    "logoText": "SAN",
+    "accentColor": "#D97706"
+  },
+  {
+    "id": "aastha-bhajan",
+    "name": "Aastha Bhajan",
+    "category": "Devotional & Spiritual",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube-nocookie.com/embed/live_stream?channel=UCUCp-8fHFRw50J4eUIMJtNQ",
+    "logoText": "ABH",
+    "accentColor": "#F59E0B"
+  },
+  {
+    "id": "9xm",
+    "name": "9XM",
+    "category": "Music",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://wiselp.wiseplayout.com/9XM/master.m3u8",
+    "logoText": "9XM",
+    "accentColor": "#DB2777"
+  },
+  {
+    "id": "9x-jalwa",
+    "name": "9X Jalwa",
+    "category": "Music",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8",
+    "logoText": "9XJ",
+    "accentColor": "#9333EA"
+  },
+  {
+    "id": "9x-tashan",
+    "name": "9X Tashan",
+    "category": "Music",
+    "language": "Punjabi",
+    "type": "hls",
+    "sourceUrl": "https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg01281-9xmediapvtltd-9xtashan-samsungin/playlist.m3u8",
+    "logoText": "9XT",
+    "accentColor": "#C026D3"
+  },
+  {
+    "id": "dd-national",
+    "name": "DD National",
+    "category": "Entertainment & Movies",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube-nocookie.com/embed/live_stream?channel=UCSjPe5kinQtwcyHcFJyyMfw",
+    "logoText": "DD1",
+    "accentColor": "#0EA5E9"
+  },
+  {
+    "id": "b4u-bhojpuri",
+    "name": "B4U Bhojpuri",
+    "category": "Entertainment & Movies",
+    "language": "Bhojpuri",
+    "type": "hls",
+    "sourceUrl": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8",
+    "logoText": "B4U",
+    "accentColor": "#EAB308"
+  },
+  {
+    "id": "etv-cinema",
+    "name": "ETV Cinema HD",
+    "category": "Entertainment & Movies",
+    "language": "Telugu",
+    "type": "hls",
+    "sourceUrl": "https://d1z9okhs5q5o80.cloudfront.net/e8903f8e970841deb594cc7c7f11bc8a/etv6N316.m3u8",
+    "logoText": "ETV",
+    "accentColor": "#7C3AED"
+  },
+  {
+    "id": "aakaash-aath",
+    "name": "Aakaash Aath",
+    "category": "Entertainment & Movies",
+    "language": "Bengali",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/969/master.m3u8",
+    "logoText": "AA8",
+    "accentColor": "#F43F5E"
+  },
+  {
+    "id": "epic-kids",
+    "name": "Gubbare (Epic Kids)",
+    "category": "Kids & Education",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8",
+    "logoText": "GUB",
+    "accentColor": "#10B981"
+  },
+  {
+    "id": "gyandarshan",
+    "name": "DD Gyandarshan",
+    "category": "Kids & Education",
+    "language": "Hindi / English",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/14/master.m3u8",
+    "logoText": "GD",
+    "accentColor": "#059669"
+  },
+  {
+    "id": "chithiram",
+    "name": "Chithiram TV",
+    "category": "Kids & Education",
+    "language": "Tamil",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/1243/master.m3u8",
+    "logoText": "CHI",
+    "accentColor": "#14B8A6"
+  },
+  {
+    "id": "epic-tv",
+    "name": "EPIC TV",
+    "category": "Sports & Infotainment",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf",
+    "logoText": "EPIC",
+    "accentColor": "#6366F1"
+  },
+  {
+    "id": "kabaddi-24x7",
+    "name": "Kabaddi 24x7",
+    "category": "Sports & Infotainment",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8",
+    "logoText": "K24",
+    "accentColor": "#F97316"
+  },
+  {
+    "id": "nasa-tv",
+    "name": "NASA TV",
+    "category": "Sports & Infotainment",
+    "language": "English",
+    "type": "hls",
+    "sourceUrl": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
+    "logoText": "NASA",
+    "accentColor": "#1D4ED8"
+  }
+]

@@ -198,5 +198,535 @@
     "sourceUrl": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
     "logoText": "NASA",
     "accentColor": "#1D4ED8"
+  },
+  {
+    "id": "aaj-tak",
+    "name": "Aaj Tak",
+    "category": "News",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8",
+    "logoText": "AT",
+    "accentColor": "#DC2626"
+  },
+  {
+    "id": "ndtv-india",
+    "name": "NDTV India",
+    "category": "News",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8",
+    "logoText": "NDTV",
+    "accentColor": "#B91C1C"
+  },
+  {
+    "id": "abp-news",
+    "name": "ABP News",
+    "category": "News",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8",
+    "logoText": "ABP",
+    "accentColor": "#E11D48"
+  },
+  {
+    "id": "india-tv",
+    "name": "India TV",
+    "category": "News",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8",
+    "logoText": "ITV",
+    "accentColor": "#2563EB"
+  },
+  {
+    "id": "news18-india",
+    "name": "News18 India",
+    "category": "News",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8",
+    "logoText": "N18I",
+    "accentColor": "#EF4444"
+  },
+  {
+    "id": "republic-bharat",
+    "name": "Republic Bharat",
+    "category": "News",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/1053/master.m3u8",
+    "logoText": "R.B",
+    "accentColor": "#991B1B"
+  },
+  {
+    "id": "tv9-bharatvarsh",
+    "name": "TV9 Bharatvarsh",
+    "category": "News",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://bharatvarshnews9.akamaized.net/ts-ap-s1-n1/playlist/amg01106-amg01106c2-amgplt0844/playlist.m3u8",
+    "logoText": "TV9",
+    "accentColor": "#F97316"
+  },
+  {
+    "id": "good-news-today",
+    "name": "Good News Today (GNT)",
+    "category": "News",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://cc-89m9zu7a2upfe.akamaized.net/hls/live/2016145/gnt/gntlive/playlist.m3u8",
+    "logoText": "GNT",
+    "accentColor": "#0EA5E9"
+  },
+  {
+    "id": "news24",
+    "name": "News24",
+    "category": "News",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/253/master.m3u8",
+    "logoText": "N24",
+    "accentColor": "#EA580C"
+  },
+  {
+    "id": "sansad-tv",
+    "name": "Sansad TV",
+    "category": "News",
+    "language": "Hindi / English",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCISgnSNwqQ2i8lhCun3KtQg",
+    "logoText": "STV",
+    "accentColor": "#15803D"
+  },
+  {
+    "id": "ndtv-24x7",
+    "name": "NDTV 24x7",
+    "category": "News",
+    "language": "English",
+    "type": "hls",
+    "sourceUrl": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8",
+    "logoText": "24x7",
+    "accentColor": "#0F172A"
+  },
+  {
+    "id": "india-today",
+    "name": "India Today",
+    "category": "News",
+    "language": "English",
+    "type": "hls",
+    "sourceUrl": "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8",
+    "logoText": "IT",
+    "accentColor": "#DC2626"
+  },
+  {
+    "id": "republic-world",
+    "name": "Republic World",
+    "category": "News",
+    "language": "English",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCwqusr8YDwM-3mEYTDeJHzw",
+    "logoText": "REP",
+    "accentColor": "#7F1D1D"
+  },
+  {
+    "id": "times-now",
+    "name": "Times Now",
+    "category": "News",
+    "language": "English",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UC6RJ7-PaXg6TIH2BzZfTV7w",
+    "logoText": "TN",
+    "accentColor": "#1D4ED8"
+  },
+  {
+    "id": "al-jazeera-english",
+    "name": "Al Jazeera English",
+    "category": "News",
+    "language": "English",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCNye-wNBqNL5ZzHSJj3l8Bg",
+    "logoText": "AJE",
+    "accentColor": "#D97706"
+  },
+  {
+    "id": "dw-news",
+    "name": "DW News",
+    "category": "News",
+    "language": "English",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCknLrEdhRCp1aegoMqRaCZg",
+    "logoText": "DW",
+    "accentColor": "#0369A1"
+  },
+  {
+    "id": "france-24-english",
+    "name": "France 24 English",
+    "category": "News",
+    "language": "English",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCQfwfsi5VrQ8yKZ-UWmAEFg",
+    "logoText": "F24",
+    "accentColor": "#0284C7"
+  },
+  {
+    "id": "news18-bihar-jharkhand",
+    "name": "News18 Bihar Jharkhand",
+    "category": "News",
+    "language": "Hindi / Bhojpuri",
+    "type": "hls",
+    "sourceUrl": "https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/master.m3u8",
+    "logoText": "N18B",
+    "accentColor": "#BE123C"
+  },
+  {
+    "id": "abp-ganga",
+    "name": "ABP Ganga",
+    "category": "News",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://fta.ektv.in/live/594/master.m3u8",
+    "logoText": "ABPG",
+    "accentColor": "#0891B2"
+  },
+  {
+    "id": "abp-ananda",
+    "name": "ABP Ananda",
+    "category": "News",
+    "language": "Bengali",
+    "type": "hls",
+    "sourceUrl": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8",
+    "logoText": "ABPA",
+    "accentColor": "#E11D48"
+  },
+  {
+    "id": "abp-majha",
+    "name": "ABP Majha",
+    "category": "News",
+    "language": "Marathi",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/471/master.m3u8",
+    "logoText": "ABPM",
+    "accentColor": "#EA580C"
+  },
+  {
+    "id": "tv9-marathi",
+    "name": "TV9 Marathi",
+    "category": "News",
+    "language": "Marathi",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/2/master.m3u8",
+    "logoText": "TV9M",
+    "accentColor": "#2563EB"
+  },
+  {
+    "id": "tv9-telugu",
+    "name": "TV9 Telugu",
+    "category": "News",
+    "language": "Telugu",
+    "type": "hls",
+    "sourceUrl": "https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8",
+    "logoText": "TV9T",
+    "accentColor": "#0D9488"
+  },
+  {
+    "id": "polimer-news",
+    "name": "Polimer News",
+    "category": "News",
+    "language": "Tamil",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/1245/master.m3u8",
+    "logoText": "POL",
+    "accentColor": "#7C3AED"
+  },
+  {
+    "id": "asianet-news",
+    "name": "Asianet News",
+    "category": "News",
+    "language": "Malayalam",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/1297/master.m3u8",
+    "logoText": "ASN",
+    "accentColor": "#1D4ED8"
+  },
+  {
+    "id": "satsang-tv",
+    "name": "Satsang TV",
+    "category": "Devotional & Spiritual",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCJeQx6mAyNdPUc9sJA866Xw",
+    "logoText": "SAT",
+    "accentColor": "#EA580C"
+  },
+  {
+    "id": "divya-tv",
+    "name": "Divya TV",
+    "category": "Devotional & Spiritual",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UC-UiVcn1UVE0hfdf1-nipAQ",
+    "logoText": "DIV",
+    "accentColor": "#D97706"
+  },
+  {
+    "id": "shubh-tv",
+    "name": "Shubh TV",
+    "category": "Devotional & Spiritual",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UC9aenik6D351bNErvMg50wQ",
+    "logoText": "SHU",
+    "accentColor": "#CA8A04"
+  },
+  {
+    "id": "kashi-vishwanath",
+    "name": "Shri Kashi Vishwanath Temple",
+    "category": "Devotional & Spiritual",
+    "language": "Hindi / Sanskrit",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCdMj2twWfMHXrWgX5oVdoyA",
+    "logoText": "KVT",
+    "accentColor": "#C2410C"
+  },
+  {
+    "id": "shirdi-saibaba",
+    "name": "Shri Saibaba Sansthan Shirdi",
+    "category": "Devotional & Spiritual",
+    "language": "Hindi / Marathi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCKGvJDh7g_Kzocbwy7aKicA",
+    "logoText": "SAI",
+    "accentColor": "#B45309"
+  },
+  {
+    "id": "svbc-ttd",
+    "name": "Tirumala Tirupati Devasthanams (SVBC TTD)",
+    "category": "Devotional & Spiritual",
+    "language": "Telugu / Sanskrit",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCS2Y83GD-fc7qqgNW5uj41g",
+    "logoText": "SVBC",
+    "accentColor": "#F59E0B"
+  },
+  {
+    "id": "iskcon-vrindavan",
+    "name": "ISKCON Vrindavan",
+    "category": "Devotional & Spiritual",
+    "language": "Hindi / English",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCAA6IsLVfbHrP1I_lzxv09Q",
+    "logoText": "ISK",
+    "accentColor": "#0284C7"
+  },
+  {
+    "id": "b4u-music",
+    "name": "B4U Music",
+    "category": "Music",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/415/master.m3u8",
+    "logoText": "B4UM",
+    "accentColor": "#EC4899"
+  },
+  {
+    "id": "shemaroo-filmi-gaane",
+    "name": "Shemaroo Filmi Gaane",
+    "category": "Music",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
+    "logoText": "SFG",
+    "accentColor": "#A855F7"
+  },
+  {
+    "id": "dd-bharati",
+    "name": "DD Bharati",
+    "category": "Entertainment & Movies",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCIAnlTV3O9NYWMI-DwYZaWg",
+    "logoText": "DDBH",
+    "accentColor": "#0284C7"
+  },
+  {
+    "id": "dd-archives",
+    "name": "DD Archives",
+    "category": "Entertainment & Movies",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCWxqSvqiH8PGpSNPSVtFwGw",
+    "logoText": "DDA",
+    "accentColor": "#475569"
+  },
+  {
+    "id": "shemaroo-bollywood",
+    "name": "Shemaroo Bollywood",
+    "category": "Entertainment & Movies",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCBOmfqgTZi7yDp4-3Lr_3lA",
+    "logoText": "SHM",
+    "accentColor": "#E11D48"
+  },
+  {
+    "id": "rajshri",
+    "name": "Rajshri",
+    "category": "Entertainment & Movies",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCEKWXRsfUHkan-D_ljU8Asw",
+    "logoText": "RAJ",
+    "accentColor": "#D97706"
+  },
+  {
+    "id": "ultra-bollywood",
+    "name": "Ultra Bollywood",
+    "category": "Entertainment & Movies",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCmL1WlDI8UkXDXCXcBQN9CA",
+    "logoText": "ULT",
+    "accentColor": "#7C3AED"
+  },
+  {
+    "id": "goldmines-bollywood",
+    "name": "Goldmines Bollywood",
+    "category": "Entertainment & Movies",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8",
+    "logoText": "GOLD",
+    "accentColor": "#CA8A04"
+  },
+  {
+    "id": "dd-bihar",
+    "name": "DD Bihar",
+    "category": "Entertainment & Movies",
+    "language": "Hindi / Bhojpuri",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCp_TLSRpKRnYf5WKMYGg9TQ",
+    "logoText": "DDBR",
+    "accentColor": "#0369A1"
+  },
+  {
+    "id": "dd-uttar-pradesh",
+    "name": "DD Uttar Pradesh",
+    "category": "Entertainment & Movies",
+    "language": "Hindi",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/36/master.m3u8",
+    "logoText": "DDUP",
+    "accentColor": "#0EA5E9"
+  },
+  {
+    "id": "dd-bangla",
+    "name": "DD Bangla",
+    "category": "Entertainment & Movies",
+    "language": "Bengali",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UClcW8Lfj5zE67tvsQ27lb_g",
+    "logoText": "DDBN",
+    "accentColor": "#2563EB"
+  },
+  {
+    "id": "dd-sahyadri",
+    "name": "DD Sahyadri",
+    "category": "Entertainment & Movies",
+    "language": "Marathi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UC-bdz-5EeUPT7lp7oSg4D5w",
+    "logoText": "DDSY",
+    "accentColor": "#EA580C"
+  },
+  {
+    "id": "dd-punjabi",
+    "name": "DD Punjabi",
+    "category": "Entertainment & Movies",
+    "language": "Punjabi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UC8GYp35wJTN2ituJr0y-7AQ",
+    "logoText": "DDPB",
+    "accentColor": "#D97706"
+  },
+  {
+    "id": "dd-tamil",
+    "name": "DD Tamil",
+    "category": "Entertainment & Movies",
+    "language": "Tamil",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/1737/master.m3u8",
+    "logoText": "DDTM",
+    "accentColor": "#0891B2"
+  },
+  {
+    "id": "dd-malayalam",
+    "name": "DD Malayalam",
+    "category": "Entertainment & Movies",
+    "language": "Malayalam",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UC4--pPs1CVZvs60uuhfjdwQ",
+    "logoText": "DDML",
+    "accentColor": "#0D9488"
+  },
+  {
+    "id": "dd-saptagiri",
+    "name": "DD Telugu (Saptagiri)",
+    "category": "Entertainment & Movies",
+    "language": "Telugu",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCcsvAreQ1IxIjWlBSpNEOWg",
+    "logoText": "DDTG",
+    "accentColor": "#7C3AED"
+  },
+  {
+    "id": "dd-chandana",
+    "name": "DD Chandana",
+    "category": "Entertainment & Movies",
+    "language": "Kannada",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCbdMik2cV8pea1jcWdX_CYA",
+    "logoText": "DDCH",
+    "accentColor": "#16A34A"
+  },
+  {
+    "id": "infobells-hindi",
+    "name": "Infobells Hindi",
+    "category": "Kids & Education",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UC1ciY6kR3yj3kaKZ6R7ewAg",
+    "logoText": "INFO",
+    "accentColor": "#10B981"
+  },
+  {
+    "id": "chuchu-tv",
+    "name": "ChuChu TV",
+    "category": "Kids & Education",
+    "language": "English / Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCBnZ16ahKA2DZ_T5W0FPUXg",
+    "logoText": "CCT",
+    "accentColor": "#06B6D4"
+  },
+  {
+    "id": "dd-kisan",
+    "name": "DD Kisan",
+    "category": "Kids & Education",
+    "language": "Hindi",
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/embed/live_stream?channel=UCnDfmcUyhgJp6xC1LmBLfUg",
+    "logoText": "DDK",
+    "accentColor": "#16A34A"
+  },
+  {
+    "id": "dd-sports",
+    "name": "DD Sports",
+    "category": "Sports & Infotainment",
+    "language": "Hindi / English",
+    "type": "hls",
+    "sourceUrl": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
+    "logoText": "DDS",
+    "accentColor": "#2563EB"
   }
 ]

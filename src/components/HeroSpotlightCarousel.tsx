@@ -27,23 +27,42 @@ export function HeroSpotlightCarousel({
   onViewCategory,
   onToggleFavorite,
 }: HeroSpotlightCarouselProps) {
+  const sectionRef = useRef<HTMLElement | null>(null);
   const trackRef = useRef<HTMLDivElement | null>(null);
   const slideRefs = useRef<(HTMLDivElement | null)[]>([]);
   const [activeIndex, setActiveIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
+  const [isInView, setIsInView] = useState(true);
 
   const scrollToSlide = useCallback(
     (index: number) => {
       if (featuredChannels.length === 0) return;
       const bounded = ((index % featuredChannels.length) + featuredChannels.length) % featuredChannels.length;
+      const track = trackRef.current;
       const slide = slideRefs.current[bounded];
-      if (slide) {
-        slide.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      if (track && slide) {
+        const targetLeft = slide.offsetLeft - (track.clientWidth - slide.offsetWidth) / 2;
+        track.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
       }
       setActiveIndex(bounded);
     },
     [featuredChannels.length]
   );
+
+  // Pause auto-advance when the carousel is scrolled out of the viewport
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el || typeof IntersectionObserver === 'undefined') return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setIsInView(entry.isIntersecting);
+      },
+      { threshold: 0.25 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   // Track which spotlight tile is closest to the horizontal center of the track
   useEffect(() => {
@@ -79,9 +98,9 @@ export function HeroSpotlightCarousel({
     };
   }, [featuredChannels.length]);
 
-  // Gentle auto-advance unless user is hovering/interacting or prefers reduced motion
+  // Gentle auto-advance only while visible and not hovered/focused
   useEffect(() => {
-    if (isPaused || featuredChannels.length <= 1) return;
+    if (isPaused || !isInView || featuredChannels.length <= 1) return;
     const prefersReducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
     if (prefersReducedMotion) return;
 
@@ -90,12 +109,13 @@ export function HeroSpotlightCarousel({
     }, 6500);
 
     return () => window.clearInterval(timer);
-  }, [activeIndex, featuredChannels.length, isPaused, scrollToSlide]);
+  }, [activeIndex, featuredChannels.length, isInView, isPaused, scrollToSlide]);
 
   if (featuredChannels.length === 0) return null;
 
   return (
     <section
+      ref={sectionRef}
       aria-label="Featured live channels by category"
       className="relative"
       onMouseEnter={() => setIsPaused(true)}

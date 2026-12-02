@@ -50,7 +50,7 @@ export function Header({
                 HStream
               </span>
               <span className="hidden text-[11px] font-medium text-slate-500 dark:text-slate-400 sm:block">
-                Free &amp; Legal Live TV
+                Free Live TV
               </span>
             </div>
           </button>

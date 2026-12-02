@@ -13,6 +13,8 @@ import {
 import { Header, type ViewMode } from './components/Header';
 import { HeroSpotlightCarousel } from './components/HeroSpotlightCarousel';
 import { CategorySpotlightRows } from './components/CategorySpotlightRows';
+import { CreatorSpotlight } from './components/CreatorSpotlight';
+import { Footer } from './components/Footer';
 import { TheaterPlayer } from './components/TheaterPlayer';
 import { CategoryTabs, type CategoryFilter } from './components/CategoryTabs';
 import { ChannelCatalog } from './components/ChannelCatalog';
@@ -308,6 +310,8 @@ export function App() {
               <span>Open Live TV &amp; All {channels.length} Channels</span>
             </button>
           </div>
+
+          <CreatorSpotlight />
         </main>
       ) : (
         <main
@@ -446,6 +450,8 @@ export function App() {
           </div>
         </main>
       )}
+
+      <Footer onSelectCategory={(category) => handleViewAllCategory(category)} />
     </div>
   );
 }

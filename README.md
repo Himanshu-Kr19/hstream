@@ -13,6 +13,9 @@
 
 ## Screenshots
 
+### Netflix-Style Home Screen (Spotlight Carousel & Category Strips)
+![HStream Home Screen](docs/screenshots/home-screen.png)
+
 ### Dark Mode Theater Player (Default `#0B0F19`)
 ![HStream Dark Mode Theater Player](docs/screenshots/dark-mode.png)
 

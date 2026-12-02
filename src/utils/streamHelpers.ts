@@ -34,6 +34,19 @@ export function buildYouTubeEmbedUrl(sourceUrl: string, muted: boolean): string 
 }
 
 /**
+ * Returns true if the current URL explicitly specifies a valid ?channel=<id> parameter.
+ */
+export function hasExplicitChannelUrlParam(channels: Channel[]): boolean {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const urlChannelId = params.get('channel')?.trim();
+    return Boolean(urlChannelId && channels.some((ch) => ch.id === urlChannelId));
+  } catch {
+    return false;
+  }
+}
+
+/**
  * Resolves the initial channel ID from ?channel=<id>, falling back to saved last-watched or first channel.
  */
 export function getInitialChannelId(channels: Channel[], savedChannelId: string | null): string {
@@ -61,6 +74,20 @@ export function syncChannelUrlParam(channelId: string): void {
     const url = new URL(window.location.href);
     if (url.searchParams.get('channel') === channelId) return;
     url.searchParams.set('channel', channelId);
+    window.history.replaceState({}, '', url.toString());
+  } catch {
+    // Ignore history API restrictions
+  }
+}
+
+/**
+ * Removes ?channel=<id> from the browser URL when returning to the Home screen.
+ */
+export function clearChannelUrlParam(): void {
+  try {
+    const url = new URL(window.location.href);
+    if (!url.searchParams.has('channel')) return;
+    url.searchParams.delete('channel');
     window.history.replaceState({}, '', url.toString());
   } catch {
     // Ignore history API restrictions

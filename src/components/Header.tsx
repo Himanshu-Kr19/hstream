@@ -1,8 +1,13 @@
 import type { RefObject } from 'react';
-import { Heart, Moon, Search, Sun, Tv, X } from 'lucide-react';
+import { Heart, Home, Moon, Radio, Search, Sun, Tv, X } from 'lucide-react';
 import type { ThemeMode } from '../types/channel';
 
+export type ViewMode = 'home' | 'watch';
+
 interface HeaderProps {
+  viewMode: ViewMode;
+  onGoHome: () => void;
+  onGoWatch: () => void;
   searchQuery: string;
   onSearchChange: (value: string) => void;
   searchInputRef: RefObject<HTMLInputElement | null>;
@@ -11,10 +16,12 @@ interface HeaderProps {
   favoritesCount: number;
   theme: ThemeMode;
   onToggleTheme: () => void;
-  onResetFilters: () => void;
 }
 
 export function Header({
+  viewMode,
+  onGoHome,
+  onGoWatch,
   searchQuery,
   onSearchChange,
   searchInputRef,
@@ -23,36 +30,68 @@ export function Header({
   favoritesCount,
   theme,
   onToggleTheme,
-  onResetFilters,
 }: HeaderProps) {
   return (
-    <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/95 dark:border-white/10 dark:bg-[#0B0F19]/95">
+    <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/95 backdrop-blur-md dark:border-white/10 dark:bg-[#0B0F19]/95">
       <div className="mx-auto flex max-w-[1600px] flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
-        {/* Brand */}
-        <button
-          type="button"
-          onClick={onResetFilters}
-          className="group flex items-center gap-2.5 rounded-xl text-left transition-transform duration-150 active:scale-[0.98]"
-          title="HStream — Show all channels"
-        >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-sky-500/15 text-sky-600 ring-1 ring-sky-500/30 dark:text-sky-400">
-            <Tv className="h-5 w-5" />
-          </span>
-          <div>
-            <span className="block text-base font-bold tracking-tight text-slate-900 dark:text-white sm:text-lg">
-              HStream
+        {/* Brand + Home / Live TV Navigation */}
+        <div className="flex items-center gap-3 sm:gap-5">
+          <button
+            type="button"
+            onClick={onGoHome}
+            className="group flex items-center gap-2.5 rounded-xl text-left transition-transform duration-150 active:scale-[0.98]"
+            title="HStream — Home"
+          >
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-sky-500/15 text-sky-600 ring-1 ring-sky-500/30 dark:text-sky-400">
+              <Tv className="h-5 w-5" />
             </span>
-            <span className="hidden text-[11px] font-medium text-slate-500 dark:text-slate-400 sm:block">
-              Free &amp; Legal Live TV
-            </span>
-          </div>
-        </button>
+            <div>
+              <span className="block text-base font-bold tracking-tight text-slate-900 dark:text-white sm:text-lg">
+                HStream
+              </span>
+              <span className="hidden text-[11px] font-medium text-slate-500 dark:text-slate-400 sm:block">
+                Free &amp; Legal Live TV
+              </span>
+            </div>
+          </button>
+
+          <nav aria-label="Primary navigation" className="flex items-center gap-1 rounded-xl border border-slate-200 bg-slate-100/70 p-1 dark:border-white/10 dark:bg-white/5">
+            <button
+              type="button"
+              onClick={onGoHome}
+              aria-current={viewMode === 'home' ? 'page' : undefined}
+              className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors sm:text-sm ${
+                viewMode === 'home'
+                  ? 'bg-white text-slate-900 shadow-sm dark:bg-sky-500 dark:text-white'
+                  : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'
+              }`}
+            >
+              <Home className="h-3.5 w-3.5" />
+              <span>Home</span>
+            </button>
+            <button
+              type="button"
+              onClick={onGoWatch}
+              aria-current={viewMode === 'watch' ? 'page' : undefined}
+              className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors sm:text-sm ${
+                viewMode === 'watch'
+                  ? 'bg-white text-slate-900 shadow-sm dark:bg-sky-500 dark:text-white'
+                  : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'
+              }`}
+            >
+              <Radio className="h-3.5 w-3.5" />
+              <span>Live TV</span>
+            </button>
+          </nav>
+        </div>
 
         {/* Search & Quick Controls */}
         <div className="flex flex-1 items-center justify-end gap-2 sm:gap-3">
           <div className="relative w-full max-w-xs sm:max-w-sm">
             <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
+              id="channel-search"
+              name="channelSearch"
               ref={searchInputRef}
               type="search"
               value={searchQuery}
